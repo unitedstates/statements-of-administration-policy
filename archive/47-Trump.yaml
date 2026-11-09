@@ -1,4 +1,14 @@
 - bills:
+  - s5653
+  document_title: S.5653 – Bipartisan American Affordability and Jobs Act of 2026
+    (November 9, 2026)
+  congress: 119
+  date_issued: '2026-11-09'
+  file: statements/47-Trump/119/2026-11-09_s5653.pdf
+  fetched_from_url: https://www.whitehouse.gov/wp-content/uploads/2026/11/SAP-S5653.pdf
+  date_fetched: '2026-11-09T19:11:18.600977'
+  source: https://www.whitehouse.gov/omb/information-resources/legislative/statements-of-administration-policy/
+- bills:
   - hr9340
   document_title: H.R. 9340 – Ratepayer Protection Act (September 30, 2026)
   congress: 119
